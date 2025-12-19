@@ -1,0 +1,16 @@
+[
+    {
+        "timestamp": "2025-12-19 13:49:29",
+        "ssid": "eduroam",
+        "download_mbps": 301.38,
+        "upload_mbps": 223.37,
+        "ping_ms": 6.91
+    },
+    {
+        "timestamp": "2025-12-19 13:50:13",
+        "ssid": "eduroam",
+        "download_mbps": 308.77,
+        "upload_mbps": 196.42,
+        "ping_ms": 4.85
+    }
+]
